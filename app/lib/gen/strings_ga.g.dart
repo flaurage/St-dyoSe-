@@ -40,7 +40,7 @@ class TranslationsGa extends Translations with BaseTranslations<AppLocale, Trans
 
   // Translations
   @override
-  String get appName => 'LocalSend';
+  String get appName => 'Stüdyo Seç';
   @override
   late final _Translations$general$ga general = _Translations$general$ga._(_root);
   @override

@@ -40,7 +40,7 @@ class TranslationsSl extends Translations with BaseTranslations<AppLocale, Trans
 
   // Translations
   @override
-  String get appName => 'LocalSend';
+  String get appName => 'Stüdyo Seç';
   @override
   late final _Translations$general$sl general = _Translations$general$sl._(_root);
   @override

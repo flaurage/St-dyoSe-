@@ -34,7 +34,7 @@ final _logger = Logger('PersistenceService');
 
 String get _windowsFile {
   final appData = Platform.environment['APPDATA'];
-  return '$appData\\LocalSend\\settings.json';
+  return '$appData\\StudioSec\\settings.json';
 }
 
 String get _windowsLegacyFile {
@@ -160,7 +160,7 @@ class PersistenceService {
     // Locale configuration upon persistence initialisation to prevent unlocalised Alias generation
     final persistedLocale = prefs.getString(_localeKey);
     if (persistedLocale == null) {
-      await LocaleSettings.useDeviceLocale();
+      await LocaleSettings.setLocale(AppLocale.tr);
     } else {
       await LocaleSettings.setLocaleRaw(persistedLocale);
     }
