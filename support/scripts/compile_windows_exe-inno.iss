@@ -12,7 +12,7 @@
 #endif
 
 #define MyAppName "Stüdyo Seç"
-#define MyAppVersion "1.19.0"
+#define MyAppVersion "1.20.0"
 #define MyAppPublisher "Stüdyo Seç"
 #define MyAppURL "https://localsend.org"
 #define MyAppExeName "StudioSec.exe"

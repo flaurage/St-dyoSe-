@@ -4,6 +4,7 @@ import 'package:desktop_drop/desktop_drop.dart';
 import 'package:flutter/material.dart';
 import 'package:localsend_app/config/init.dart';
 import 'package:localsend_app/config/theme.dart';
+import 'package:localsend_app/gen/assets.gen.dart';
 import 'package:localsend_app/gen/strings.g.dart';
 import 'package:localsend_app/pages/home_page_controller.dart';
 import 'package:localsend_app/pages/tabs/receive_tab.dart';
@@ -116,15 +117,14 @@ class _HomePageState extends State<HomePage> with Refena {
                     extended: sizingInformation.isDesktop,
                     backgroundColor: Theme.of(context).cardColorWithElevation,
                     leading: sizingInformation.isDesktop
-                        ? const Column(
+                        ? Column(
                             children: [
-                              SizedBox(height: 20),
-                              Text(
-                                'Stüdyo Seç',
-                                style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold),
-                                textAlign: TextAlign.center,
+                              const SizedBox(height: 20),
+                              Assets.img.logo512.image(
+                                width: 180,
+                                fit: BoxFit.contain,
                               ),
-                              SizedBox(height: 20),
+                              const SizedBox(height: 20),
                             ],
                           )
                         : null,
